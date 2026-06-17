@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Unit Converter — DSPD1703</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="individualProject.css">
+</head>
+<body class="has-video-bg">
+
+  <div class="bg-video-wrap" aria-hidden="true">
+    <video autoplay muted loop playsinline>
+      <source src="c:\Users\User\OneDrive\Videos\Ultraman\YTDown_YouTube_Media_2YTuykND_4Y_001_720p.mp4" type="video/mp4">
+    </video>
+  </div>
+  <div class="bg-overlay" aria-hidden="true"></div>
+
+  <main class="page-shell">
+
+    <a class="back-link" href="index.html">← Back to Home</a>
+
+    <section class="glow-card tool-page-card">
+      <div class="card-inner">
+
+        <p class="eyebrow">Useful Tools</p>
+        <h1>Unit Converter</h1>
+        <p class="section-lede">Enter a value, then choose how you'd like to convert it.</p>
+
+        <div class="tool-form">
+
+          <div class="form-row">
+            <div class="field">
+              <label for="unitInput">Value</label>
+              <input type="text" id="unitInput" inputmode="decimal" placeholder="e.g. 100">
+            </div>
+          </div>
+
+          <div class="btn-row" id="unitOps">
+            <button type="button" class="btn btn-tool" data-conv="cm-m">cm → m</button>
+            <button type="button" class="btn btn-tool" data-conv="m-cm">m → cm</button>
+            <button type="button" class="btn btn-tool" data-conv="m-km">m → km</button>
+            <button type="button" class="btn btn-tool" data-conv="km-m">km → m</button>
+          </div>
+
+          <p class="tool-result" id="unitResult">Result will appear here.</p>
+
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <script src="individualProject.js"></script>
+</body>
+</html>

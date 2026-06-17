@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BMI Checker — DSPD1703</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="individualProject.css">
+</head>
+<body class="has-video-bg">
+
+  <div class="bg-video-wrap" aria-hidden="true">
+    <video autoplay muted loop playsinline>
+      <source src="c:\Users\User\OneDrive\Videos\Ultraman\YTDown_YouTube_Media_0c_I1NIiqP8_001_720p.mp4" type="video/mp4">
+    </video>
+  </div>
+  <div class="bg-overlay" aria-hidden="true"></div>
+
+  <main class="page-shell">
+
+    <a class="back-link" href="index.html">← Back to Home</a>
+
+    <section class="glow-card tool-page-card">
+      <div class="card-inner">
+
+        <p class="eyebrow">Useful Tools</p>
+        <h1>BMI Checker</h1>
+        <p class="section-lede">Enter your height and weight to calculate your Body Mass Index and category.</p>
+
+        <div class="tool-form">
+
+          <div class="form-row form-row--split">
+            <div class="field">
+              <label for="bmiHeight">Height (cm)</label>
+              <input type="number" id="bmiHeight" inputmode="decimal" placeholder="e.g. 170">
+            </div>
+            <div class="field">
+              <label for="bmiWeight">Weight (kg)</label>
+              <input type="number" id="bmiWeight" inputmode="decimal" placeholder="e.g. 65">
+            </div>
+          </div>
+
+          <div class="btn-row">
+            <button type="button" class="btn btn-tool" id="bmiCheckBtn">Check BMI</button>
+          </div>
+
+          <p class="tool-result" id="bmiResult">Result will appear here.</p>
+
+          <div class="bmi-scale" id="bmiScale" aria-hidden="true">
+            <span class="bmi-scale__seg bmi-scale__seg--under">Underweight<br><span>&lt;18.5</span></span>
+            <span class="bmi-scale__seg bmi-scale__seg--normal">Normal<br><span>18.5–24.9</span></span>
+            <span class="bmi-scale__seg bmi-scale__seg--over">Overweight<br><span>25–29.9</span></span>
+            <span class="bmi-scale__seg bmi-scale__seg--obese">Obese<br><span>≥30</span></span>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <script src="individualProject.js"></script>
+</body>
+</html>

@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Calculator — DSPD1703</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="individualProject.css">
+</head>
+<body class="has-video-bg">
+
+  <div class="bg-video-wrap" aria-hidden="true">
+    <video autoplay muted loop playsinline>
+      <source src="c:\Users\User\OneDrive\Videos\Ultraman\YTDown_YouTube_Media_eMpXF_ysG6s_001_720p.mp4" type="video/mp4">
+    </video>
+  </div>
+  <div class="bg-overlay" aria-hidden="true"></div>
+
+  <main class="page-shell">
+
+    <a class="back-link" href="index.html">← Back to Home</a>
+
+    <section class="glow-card tool-page-card">
+      <div class="card-inner">
+
+        <p class="eyebrow">Useful Tools</p>
+        <h1>Calculator</h1>
+        <p class="section-lede">Enter two numbers, pick an operation, and get the result.</p>
+
+        <div class="tool-form">
+
+          <div class="form-row form-row--split">
+            <div class="field">
+              <label for="calcNum1">Number 1</label>
+              <input type="number" id="calcNum1" inputmode="decimal" placeholder="e.g. 12">
+            </div>
+            <div class="field">
+              <label for="calcNum2">Number 2</label>
+              <input type="number" id="calcNum2" inputmode="decimal" placeholder="e.g. 4">
+            </div>
+          </div>
+
+          <div class="btn-row" id="calcOps">
+            <button type="button" class="btn btn-tool" data-op="add">+ Add</button>
+            <button type="button" class="btn btn-tool" data-op="subtract">− Subtract</button>
+            <button type="button" class="btn btn-tool" data-op="multiply">× Multiply</button>
+            <button type="button" class="btn btn-tool" data-op="divide">÷ Divide</button>
+          </div>
+
+          <p class="tool-result" id="calcResult">Result will appear here.</p>
+
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <script src="individualProject.js"></script>
+</body>
+</html>

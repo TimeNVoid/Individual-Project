@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Income Tax Calculator — DSPD1703</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="individualProject.css">
+</head>
+<body class="has-video-bg">
+
+  <div class="bg-video-wrap" aria-hidden="true">
+    <video autoplay muted loop playsinline>
+      <source src="c:\Users\User\OneDrive\Videos\Ultraman\YTDown_YouTube_Media_hTvGAwu9IhY_001_720p.mp4" type="video/mp4">
+    </video>
+  </div>
+  <div class="bg-overlay" aria-hidden="true"></div>
+
+  <main class="page-shell">
+
+    <a class="back-link" href="index.html">← Back to Home</a>
+
+    <section class="glow-card tool-page-card">
+      <div class="card-inner">
+
+        <p class="eyebrow">Useful Tools</p>
+        <h1>Income Tax Calculator</h1>
+        <p class="section-lede">
+          Enter your annual chargeable income (RM) to estimate your tax payable using a simplified
+          progressive bracket system.
+        </p>
+
+        <div class="tool-form">
+
+          <div class="form-row">
+            <div class="field">
+              <label for="taxIncome">Annual Chargeable Income (RM)</label>
+              <input type="number" id="taxIncome" inputmode="decimal" placeholder="e.g. 45000">
+            </div>
+          </div>
+
+          <div class="btn-row">
+            <button type="button" class="btn btn-tool" id="taxCalcBtn">Calculate Tax</button>
+          </div>
+
+          <p class="tool-result" id="taxResult">Result will appear here.</p>
+
+          <p class="tool-note">
+            * Illustrative bracket table for demonstration purposes only — not official tax advice.
+          </p>
+
+          <table class="tax-table" id="taxTable">
+            <thead>
+              <tr><th>Chargeable Income (RM)</th><th>Rate</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>0 – 5,000</td><td>0%</td></tr>
+              <tr><td>5,001 – 20,000</td><td>1%</td></tr>
+              <tr><td>20,001 – 35,000</td><td>3%</td></tr>
+              <tr><td>35,001 – 50,000</td><td>8%</td></tr>
+              <tr><td>50,001 – 70,000</td><td>13%</td></tr>
+              <tr><td>70,001 – 100,000</td><td>21%</td></tr>
+              <tr><td>100,001+</td><td>24%</td></tr>
+            </tbody>
+          </table>
+
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <script src="individualProject.js"></script>
+</body>
+</html>
